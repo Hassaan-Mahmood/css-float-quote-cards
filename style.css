@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin:0; font-family: Georgia, 'Times New Roman', serif; background: linear-gradient(180deg,#fff8ec,#fdf3e3); color:#3f3428; }
+header { text-align:center; padding:3rem 1.25rem 1.5rem; }
+header h1 { margin:0 0 .6rem; font-size:clamp(2.2rem,5vw,3.4rem); color:#7c4a12; }
+header p { max-width:620px; margin:0 auto; line-height:1.65; color:#6b5b45; }
+#shuffle-btn { margin-top:1.2rem; padding:.7rem 1.4rem; border:0; border-radius:999px; background:#b45309; color:#fff; font:inherit; font-weight:bold; cursor:pointer; transition:transform .15s ease, background .15s ease; }
+#shuffle-btn:hover { background:#92400e; transform:translateY(-2px); }
+#status { min-height:1.4rem; font-style:italic; }
+main { padding:1rem 1rem 2.5rem; }
+.cards-container { max-width:1180px; margin:0 auto; }
+.clearfix::after { content:""; display:table; clear:both; }
+.quote-card { float:left; width:calc(25% - 24px); margin:12px; padding:1.8rem 1.4rem; border:1px solid #ead9bd; border-radius:20px; background:#fffdf8; text-align:center; min-height:300px; cursor:pointer; transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.quote-card:hover, .quote-card:focus-visible { transform:translateY(-8px); box-shadow:0 22px 40px rgba(124,74,18,.18); border-color:#d9a441; outline:none; }
+.quote-card.selected { border-color:#b45309; box-shadow:0 0 0 3px rgba(180,83,9,.35), 0 22px 40px rgba(124,74,18,.18); }
+.icon { width:58px; height:58px; margin:0 auto 1.1rem; border-radius:50%; display:grid; place-items:center; }
+.icon svg { width:30px; height:30px; }
+.amber .icon { background:#fef3c7; color:#b45309; }
+.green .icon { background:#dcfce7; color:#15803d; }
+.blue .icon { background:#dbeafe; color:#1d4ed8; }
+.purple .icon { background:#ede9fe; color:#6d28d9; }
+blockquote { margin:0 0 1rem; font-size:1.18rem; line-height:1.55; font-style:italic; }
+.author { margin:0; font-weight:bold; color:#7c4a12; letter-spacing:.02em; }
+footer { text-align:center; color:#8a7557; padding:0 1rem 2.4rem; }
+@media (max-width:900px) { .quote-card { width:calc(50% - 24px); min-height:260px; } }
+@media (max-width:540px) { .quote-card { float:none; width:auto; margin:12px 4px; min-height:0; } }
